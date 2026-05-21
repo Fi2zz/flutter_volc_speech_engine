@@ -1,0 +1,33 @@
+name: volc_speech_engine
+description: >
+  Flutter plugin for Volcengine Speech Engine (Dialog).
+  Provides real-time end-to-end voice dialogue capabilities
+  based on Doubao speech model with low-latency bidirectional
+  streaming voice interaction.
+version: 1.0.0
+homepage: https://github.com/volcengine/volc_speech_engine
+repository: https://github.com/volcengine/volc_speech_engine
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: '>=3.10.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  meta: ^1.11.0
+  plugin_platform_interface: ^2.1.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: com.volcengine.speech_engine
+        pluginClass: VolcSpeechEnginePlugin
+      ios:
+        pluginClass: VolcSpeechEnginePlugin
